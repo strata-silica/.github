@@ -1,10 +1,12 @@
-# Support · 获取帮助
+# Support
 
-| 需求 | 渠道 |
+**English** · [简体中文](SUPPORT.zh-CN.md)
+
+| Need | Channel |
 | --- | --- |
-| 安装、升级、apply 相关问题 | [Discussions · Q&A](https://github.com/strata-silica/storage-gitops/discussions) |
-| 可复现的缺陷 | [storage-gitops Issues](https://github.com/strata-silica/storage-gitops/issues/new/choose) |
-| 安全漏洞 | [SECURITY.md](SECURITY.md)，请勿公开发帖 |
-| 文档 | [README](https://github.com/strata-silica/storage-gitops#readme) · [Wiki](https://github.com/strata-silica/storage-gitops/wiki) |
+| Install, upgrade or apply questions | [Discussions · Q&A](https://github.com/strata-silica/storage-gitops/discussions) |
+| Reproducible bugs | [storage-gitops Issues](https://github.com/strata-silica/storage-gitops/issues/new/choose) |
+| Security vulnerabilities | [SECURITY.md](SECURITY.md); do not post publicly |
+| Documentation | [README](https://github.com/strata-silica/storage-gitops#readme) · [Wiki](https://github.com/strata-silica/storage-gitops/wiki) |
 
-提问时请附版本（`storagectl --version` 或 Release tag）、组件、相关 workflow run 链接，以及期望与实际结果。不要粘贴凭据、内部地址、租户数据或原始日志。
+When asking, include the version (`storagectl --version` or the Release tag), the component, related workflow run links, and expected versus actual results. Do not paste credentials, internal endpoints, tenant data or raw logs.

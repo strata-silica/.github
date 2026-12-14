@@ -1,5 +1,7 @@
 # Security policy
 
+**English** · [简体中文](SECURITY.zh-CN.md)
+
 ## Supported versions
 
 Security fixes target the default branch and currently supported releases. Repository maintainers identify supported release branches in release notes when they differ from the default branch.
