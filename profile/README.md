@@ -9,7 +9,7 @@ Rook/Ceph provide block, filesystem and object storage. Harbor/Trivy host OCI
 images with vulnerability scans and SBOM. Rclone CSI connects external storage.
 Runtime Anatomy records storage commits, diffs, restore and bounded file-access evidence.
 
-[Install Storage GitOps](https://github.com/strata-silica/storage-gitops/blob/main/docs/standalone-storage.md) · [GitOps apply](https://github.com/strata-silica/storage-gitops/blob/main/docs/gitops-apply.md) · [Components and qualification](https://github.com/strata-silica/storage-gitops/blob/main/docs/component-qualification.md) · [Customer evidence](https://strata-silica.github.io/storage-gitops/#customers)
+[Website](https://stsil.com/en/) · [Install Storage GitOps](https://github.com/strata-silica/storage-gitops/blob/main/docs/standalone-storage.md) · [GitOps apply](https://github.com/strata-silica/storage-gitops/blob/main/docs/gitops-apply.md) · [Components and qualification](https://github.com/strata-silica/storage-gitops/blob/main/docs/component-qualification.md) · [Customer evidence](https://strata-silica.github.io/storage-gitops/#customers)
 
 ## Start here
 
@@ -18,8 +18,10 @@ Runtime Anatomy records storage commits, diffs, restore and bounded file-access 
 | Download and install | [Latest release](https://github.com/strata-silica/storage-gitops/releases/latest) · [Install and recovery checks](https://github.com/strata-silica/storage-gitops/blob/main/docs/runtime-images.md) |
 | See how changes reach a cluster | [GitOps apply flow](https://github.com/strata-silica/storage-gitops/blob/main/docs/gitops-apply.md) |
 | Browse the API | [Scalar reference](https://strata-silica.github.io/storage-gitops/api-reference/) · [storagectl](https://github.com/strata-silica/storage-gitops/blob/main/docs/storage-api.md) |
+| Manage Harbor projects, members and robots | [`storagectl harbor`](https://github.com/strata-silica/storage-gitops/blob/main/docs/infrastructure-interfaces.md#harbor-runtime-administration) |
+| Try storage in the browser | [Storage console](https://stsil.com/console/) · [RE8CH entry](https://stsil.com/re8ch) |
 | Verify provenance | [Attestations](https://github.com/strata-silica/storage-gitops/attestations) · [GHCR packages](https://github.com/orgs/strata-silica/packages) |
-| Ask or discuss | [Discussions](https://github.com/strata-silica/storage-gitops/discussions) |
+| Ask or discuss | [Discussions](https://github.com/orgs/strata-silica/discussions) |
 | Read operating history | [Wiki](https://github.com/strata-silica/storage-gitops/wiki) |
 | Report a vulnerability | [Security policy](https://github.com/strata-silica/.github/blob/main/SECURITY.md) |
 
@@ -28,9 +30,8 @@ Runtime Anatomy records storage commits, diffs, restore and bounded file-access 
 | Customer | Native receipt | Live usage |
 | --- | --- | --- |
 | RE8CH | [![RE8CH receipt](https://strata-silica.github.io/storage-gitops/customer-status/re8ch-native.svg)](https://strata-silica.github.io/storage-gitops/#customers) | [![RE8CH usage](https://strata-silica.github.io/storage-gitops/customer-status/re8ch-usage.svg)](https://github.com/strata-silica/storage-gitops/blob/main/customers/USAGE.md) |
-| Lumora Lab · qualification | [![Lumora receipt](https://strata-silica.github.io/storage-gitops/customer-status/lumora-lab-native.svg)](https://strata-silica.github.io/storage-gitops/#customers) | [![Lumora usage](https://strata-silica.github.io/storage-gitops/customer-status/lumora-lab-usage.svg)](https://github.com/strata-silica/storage-gitops/blob/main/customers/USAGE.md) |
 
-These are the same validated declarations used by the product repository.
+Only customers are listed, using the same validated declarations used by the product repository. Qualification environments stay on the [evidence page](https://strata-silica.github.io/storage-gitops/#customers).
 Reporting is opt-in. Native apply is distinct from readiness, functional
 acceptance, usage freshness and legacy delivery. Missing/off/stale reporting is
 shown explicitly; a collector cannot refresh an old installation success.
